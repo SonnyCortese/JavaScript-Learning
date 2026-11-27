@@ -1,0 +1,90 @@
+button {
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: monospace;
+}
+
+h1,
+h2,
+p {
+  font-family: monospace;
+}
+
+.container {
+  max-width: 80%;
+  margin: auto;
+}
+
+#increment-btn {
+  background-color: #4caf50;
+  border: #3f8a41 solid 3px;
+  color: white;
+  width: 175px;
+  height: 50px;
+}
+
+#increment-btn:hover {
+  background-color: #3f8a41;
+}
+
+#reset-btn {
+  background-color: #f44336;
+  border: #ba1d1d solid 3px;
+  color: white;
+  width: 175px;
+  height: 50px;
+}
+
+#reset-btn:hover {
+  background-color: #ba1d1d;
+}
+
+#save-btn {
+  background-color: #2196f3;
+  border: #3868ce solid 3px;
+  color: white;
+  width: 175px;
+  height: 50px;
+}
+
+#save-btn:hover {
+  background-color: #3868ce;
+}
+
+#clearSaves-btn {
+  background-color: rgb(127, 72, 255);
+  border: #5f00d2 solid 3px;
+  color: white;
+  width: 175px;
+  height: 50px;
+}
+
+#clearSaves-btn:hover {
+  background-color: #5f00d2;
+}
+
+#saveReset-btn {
+  background-color: orange;
+  border: #d36516 solid 3px;
+  color: white;
+  width: 175px;
+  height: 50px;
+}
+
+#saveReset-btn:hover {
+  background-color: #d36516;
+}
+
+#wipeAll-btn {
+  background-color: rgb(77, 77, 77);
+  border: #000000 solid 3px;
+  color: white;
+  width: 175px;
+  height: 50px;
+}
+
+#wipeAll-btn:hover {
+  background-color: #000000;
+}
